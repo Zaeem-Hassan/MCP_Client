@@ -1,0 +1,15 @@
+[project]
+name = "building-mcp-client"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=2.13.0.2",
+    "langchain>=1.0.5",
+    "langchain-groq>=1.0.0",
+    "langchain-mcp-adapters>=0.1.12",
+    "manim>=0.19.0",
+    "mcp>=1.21.0",
+    "python-dotenv>=1.2.1",
+]
